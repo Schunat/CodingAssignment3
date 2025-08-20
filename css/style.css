@@ -3,15 +3,15 @@
             background-size: cover;
             font-family: "Roboto";
             color: #436b15;
-            margin: 1px:
+            margin: 1px;
         }
 
     h1, h2, h3 {
         font-family: Libre Baskerville, serif;
         color: #000;
         text-shadow: 1px 1px 1px #96cc58;
-        font-style: smallcaps;
-    /*font-size:30px: */
+        font-variant: small-caps;
+        font-size:30px; 
     }
 
     p {
@@ -21,19 +21,23 @@
     li {
         color:green;
     }
-    div {
-
-  /*border: double white;*/
+div {
+    /*border: double white;*/
 }
-
+figure{
+    display: inline-block;
+}
 .wrapper {
-
-  display: flex;
-
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
 }
 
 .wrapper div {
 
   flex: 1;
 
+}
+footer {
+    text-align: center
 }
